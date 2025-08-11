@@ -40,3 +40,23 @@ a {
     color-scheme: dark;
   }
 }
+
+form > div {
+  margin: 10px 0;
+  display: flex;
+}
+
+form > div label {
+  width: 110px;
+}
+
+form em {
+  font-size: small;
+  padding-left: 5px;
+  color: red;
+  font-style: normal;
+}
+
+button {
+  padding: 5px;
+}

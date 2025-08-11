@@ -1,0 +1,141 @@
+/* Form.module.css */
+
+/* Container for the entire form */
+.container {
+  max-width: 450px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background: #f5f7fa;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  transition: box-shadow 0.3s ease;
+}
+
+.container:hover {
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* Form title styling */
+.title {
+  text-align: center;
+  font-size: 1.8rem;
+  margin-bottom: 1.5rem;
+  color: #222;
+  letter-spacing: 1.5px;
+  animation: fadeInDown 0.7s ease forwards;
+}
+
+/* Animation for title */
+@keyframes fadeInDown {
+  0% {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Wrapper around each field (label + input + error) */
+.fieldWrapper {
+  margin-bottom: 1.3rem;
+  display: flex;
+  flex-direction: column;
+  animation: fadeInUp 0.7s ease forwards;
+}
+
+/* Animation for fields */
+@keyframes fadeInUp {
+  0% {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Scoped label style */
+/* Note: CSS Modules require classes to be local. 
+   Can't style global 'label' without a class name. */
+.label {
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  color: #333;
+  user-select: none;
+}
+
+/* Scoped input style */
+.input {
+  padding: 0.55rem 0.75rem;
+  font-size: 1rem;
+  border: 2px solid #ccc;
+  border-radius: 6px;
+  outline-offset: 2px;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+  font-family: inherit;
+}
+
+/* Focus style for inputs */
+.input:focus {
+  border-color: #0070f3;
+  box-shadow: 0 0 8px rgba(0, 112, 243, 0.5);
+}
+
+/* Error message styling */
+.errorMsg {
+  margin-top: 0.3rem;
+  font-style: normal;
+  color: #e00;
+  font-size: 0.85rem;
+  opacity: 0;
+  animation: errorFadeIn 0.3s forwards;
+}
+
+@keyframes errorFadeIn {
+  to {
+    opacity: 1;
+  }
+}
+
+/* Button styles */
+.button {
+  width: 100%;
+  padding: 0.75rem 0;
+  font-size: 1.1rem;
+  background-color: #0070f3;
+  color: white;
+  font-weight: 700;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 1rem;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  user-select: none;
+}
+
+.button:hover {
+  background-color: #005bb5;
+  transform: scale(1.05);
+}
+
+.responseMessage {
+  margin-top: 1rem;
+  text-align: center;
+  font-size: 1rem;
+  color: #1a7f37;
+  font-weight: 600;
+  animation: fadeIn 0.6s ease forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
